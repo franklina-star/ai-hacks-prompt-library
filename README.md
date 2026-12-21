@@ -5,6 +5,13 @@ For leaders and new founders building with AI.
 
 | # | Hack | Tool | Prompt |
 |---|---|---|---|
+| 21 | Test Your Business Idea Before You Quit with Claude | Claude + Perplexity | [Test Your Business Idea Before You Quit with Claude - AIhack 21](Test%20Your%20Business%20Idea%20Before%20You%20Quit%20with%20Claude%20-%20AIhack%2021.md) |
+| 20 | Type with Your Voice for Free with Handy | Handy | [Type with Your Voice for Free with Handy - AIhack 20](Type%20with%20Your%20Voice%20for%20Free%20with%20Handy%20-%20AIhack%2020.md) |
+| 19 | Turn Your 9-to-5 Skill into Your First Offer with Claude | Claude | [Turn Your 9-to-5 Skill into Your First Offer with Claude - AIhack 19](Turn%20Your%209-to-5%20Skill%20into%20Your%20First%20Offer%20with%20Claude%20-%20AIhack%2019.md) |
+| 18 | Research Any Competitor in 5 Minutes with Perplexity | Perplexity | [Research Any Competitor in 5 Minutes with Perplexity - AIhack 18](Research%20Any%20Competitor%20in%205%20Minutes%20with%20Perplexity%20-%20AIhack%2018.md) |
+| 17 | Free Follow-Ups That Send Themselves with Activepieces | Activepieces | [Free Follow-Ups That Send Themselves with Activepieces - AIhack 17](Free%20Follow-Ups%20That%20Send%20Themselves%20with%20Activepieces%20-%20AIhack%2017.md) |
+| 16 | Turn a 60-Page Report into a Podcast with NotebookLM | NotebookLM | [Turn a 60-Page Report into a Podcast with NotebookLM - AIhack 16](Turn%20a%2060-Page%20Report%20into%20a%20Podcast%20with%20NotebookLM%20-%20AIhack%2016.md) |
+| 15 | Stop Explaining Your Work Twice with Claude Projects | Claude | [Stop Explaining Your Work Twice with Claude Projects - AIhack 15](Stop%20Explaining%20Your%20Work%20Twice%20with%20Claude%20Projects%20-%20AIhack%2015.md) |
 | 14 | Codex or Claude: Which One to Build With | Claude, Codex | [Codex or Claude: Which One to Build With - AIhack 14](Codex%20or%20Claude%3A%20Which%20One%20to%20Build%20With%20-%20AIhack%2014.md) |
 | 13 | 3 Settings to Check Before AI Acts for You | Muse, ChatGPT, Claude | [3 Settings to Check Before AI Acts for You - AIhack 13](3%20Settings%20to%20Check%20Before%20AI%20Acts%20for%20You%20-%20AIhack%2013.md) |
 | 12 | Build a Quote Calculator for Your Clients with Codex | Codex | [Build a Quote Calculator for Your Clients with Codex - AIhack 12](Build%20a%20Quote%20Calculator%20for%20Your%20Clients%20with%20Codex%20-%20AIhack%2012.md) |
