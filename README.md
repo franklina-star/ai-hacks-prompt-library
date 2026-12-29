@@ -5,6 +5,8 @@ For leaders and new founders building with AI.
 
 | # | Hack | Tool | Prompt |
 |---|---|---|---|
+| 24 | Keep Your 2027 Goals with ChatGPT | ChatGPT | [Keep Your 2027 Goals with ChatGPT - AIhack 24](Keep%20Your%202027%20Goals%20with%20ChatGPT%20-%20AIhack%2024.md) |
+| 23 | Get 2x Usage This Week with Claude | Claude | [Get 2x Usage This Week with Claude - AIhack 23](Get%202x%20Usage%20This%20Week%20with%20Claude%20-%20AIhack%2023.md) |
 | 22 | Stop Typing Your Emails with Claude Quick Write | Claude | [Stop Typing Your Emails with Claude Quick Write - AIhack 22](Stop%20Typing%20Your%20Emails%20with%20Claude%20Quick%20Write%20-%20AIhack%2022.md) |
 | 21 | Test Your Business Idea Before You Quit with Claude | Claude + Perplexity | [Test Your Business Idea Before You Quit with Claude - AIhack 21](Test%20Your%20Business%20Idea%20Before%20You%20Quit%20with%20Claude%20-%20AIhack%2021.md) |
 | 20 | Type with Your Voice for Free with Handy | Handy | [Type with Your Voice for Free with Handy - AIhack 20](Type%20with%20Your%20Voice%20for%20Free%20with%20Handy%20-%20AIhack%2020.md) |
