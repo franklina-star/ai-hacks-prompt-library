@@ -5,6 +5,7 @@ For leaders and new founders building with AI.
 
 | # | Hack | Tool | Prompt |
 |---|---|---|---|
+| 22 | Stop Typing Your Emails with Claude Quick Write | Claude | [Stop Typing Your Emails with Claude Quick Write - AIhack 22](Stop%20Typing%20Your%20Emails%20with%20Claude%20Quick%20Write%20-%20AIhack%2022.md) |
 | 21 | Test Your Business Idea Before You Quit with Claude | Claude + Perplexity | [Test Your Business Idea Before You Quit with Claude - AIhack 21](Test%20Your%20Business%20Idea%20Before%20You%20Quit%20with%20Claude%20-%20AIhack%2021.md) |
 | 20 | Type with Your Voice for Free with Handy | Handy | [Type with Your Voice for Free with Handy - AIhack 20](Type%20with%20Your%20Voice%20for%20Free%20with%20Handy%20-%20AIhack%2020.md) |
 | 19 | Turn Your 9-to-5 Skill into Your First Offer with Claude | Claude | [Turn Your 9-to-5 Skill into Your First Offer with Claude - AIhack 19](Turn%20Your%209-to-5%20Skill%20into%20Your%20First%20Offer%20with%20Claude%20-%20AIhack%2019.md) |
