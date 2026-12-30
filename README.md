@@ -5,6 +5,14 @@ For leaders and new founders building with AI.
 
 | # | Hack | Tool | Prompt |
 |---|---|---|---|
+| 32 | Stop Chasing Replies with ChatGPT | ChatGPT | [Stop Chasing Replies with ChatGPT - AIhack 32](Stop%20Chasing%20Replies%20with%20ChatGPT%20-%20AIhack%2032.md) |
+| 31 | Track Your Weekly Wins with Claude | Claude | [Track Your Weekly Wins with Claude - AIhack 31](Track%20Your%20Weekly%20Wins%20with%20Claude%20-%20AIhack%2031.md) |
+| 30 | Sound Like Yourself with Copilot | Copilot in Outlook | [Sound Like Yourself with Copilot - AIhack 30](Sound%20Like%20Yourself%20with%20Copilot%20-%20AIhack%2030.md) |
+| 29 | Make Slides on a Walk with Claude | Claude | [Make Slides on a Walk with Claude - AIhack 29](Make%20Slides%20on%20a%20Walk%20with%20Claude%20-%20AIhack%2029.md) |
+| 28 | Design Your Product in 3D with Claude | Claude | [Design Your Product in 3D with Claude - AIhack 28](Design%20Your%20Product%20in%203D%20with%20Claude%20-%20AIhack%2028.md) |
+| 27 | Turn Notes Into a Plan with Claude | Claude | [Turn Notes Into a Plan with Claude - AIhack 27](Turn%20Notes%20Into%20a%20Plan%20with%20Claude%20-%20AIhack%2027.md) |
+| 26 | Price Your Side Business with Claude | Claude | [Price Your Side Business with Claude - AIhack 26](Price%20Your%20Side%20Business%20with%20Claude%20-%20AIhack%2026.md) |
+| 25 | Reset Your AI Memory with ChatGPT | ChatGPT | [Reset Your AI Memory with ChatGPT - AIhack 25](Reset%20Your%20AI%20Memory%20with%20ChatGPT%20-%20AIhack%2025.md) |
 | 24 | Keep Your 2027 Goals with ChatGPT | ChatGPT | [Keep Your 2027 Goals with ChatGPT - AIhack 24](Keep%20Your%202027%20Goals%20with%20ChatGPT%20-%20AIhack%2024.md) |
 | 23 | Get 2x Usage This Week with Claude | Claude | [Get 2x Usage This Week with Claude - AIhack 23](Get%202x%20Usage%20This%20Week%20with%20Claude%20-%20AIhack%2023.md) |
 | 22 | Stop Typing Your Emails with Claude Quick Write | Claude | [Stop Typing Your Emails with Claude Quick Write - AIhack 22](Stop%20Typing%20Your%20Emails%20with%20Claude%20Quick%20Write%20-%20AIhack%2022.md) |
