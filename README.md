@@ -5,6 +5,7 @@ For leaders and new founders building with AI.
 
 | # | Hack | Tool | Prompt |
 |---|---|---|---|
+| 35 | Build Your First App with Claude | Claude | [Build Your First App with Claude - AIhack 35](Build%20Your%20First%20App%20with%20Claude%20-%20AIhack%2035.md) |
 | 34 | Let Claude Run Your Vision Board | Claude | [Let Claude Run Your Vision Board - AIhack 34](Let%20Claude%20Run%20Your%20Vision%20Board%20-%20AIhack%2034.md) |
 | 33 | Plan Your 2027 with Claude | Claude | [Plan Your 2027 with Claude - AIhack 33](Plan%20Your%202027%20with%20Claude%20-%20AIhack%2033.md) |
 | 32 | Stop Chasing Replies with ChatGPT | ChatGPT | [Stop Chasing Replies with ChatGPT - AIhack 32](Stop%20Chasing%20Replies%20with%20ChatGPT%20-%20AIhack%2032.md) |
