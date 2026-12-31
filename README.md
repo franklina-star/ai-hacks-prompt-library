@@ -1,10 +1,12 @@
 # AI Hacks for Leaders: Prompt Library
 
-Every prompt from Franklina's AI hack reels (@bringingtalentstolife), newest first.
+Every prompt from Franklina's AI hack reels and carousels (@franklina_t on Instagram, @bringingtalentstolife everywhere else), newest first.
 For leaders and new founders building with AI.
 
 | # | Hack | Tool | Prompt |
 |---|---|---|---|
+| 34 | Let Claude Run Your Vision Board | Claude | [Let Claude Run Your Vision Board - AIhack 34](Let%20Claude%20Run%20Your%20Vision%20Board%20-%20AIhack%2034.md) |
+| 33 | Plan Your 2027 with Claude | Claude | [Plan Your 2027 with Claude - AIhack 33](Plan%20Your%202027%20with%20Claude%20-%20AIhack%2033.md) |
 | 32 | Stop Chasing Replies with ChatGPT | ChatGPT | [Stop Chasing Replies with ChatGPT - AIhack 32](Stop%20Chasing%20Replies%20with%20ChatGPT%20-%20AIhack%2032.md) |
 | 31 | Track Your Weekly Wins with Claude | Claude | [Track Your Weekly Wins with Claude - AIhack 31](Track%20Your%20Weekly%20Wins%20with%20Claude%20-%20AIhack%2031.md) |
 | 30 | Sound Like Yourself with Copilot | Copilot in Outlook | [Sound Like Yourself with Copilot - AIhack 30](Sound%20Like%20Yourself%20with%20Copilot%20-%20AIhack%2030.md) |
